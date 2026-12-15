@@ -1,0 +1,5 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "me" },
+  "plugins": [{ "name": "usage-band", "source": "./usage-band" }]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "Row above the prompt showing session (5-hour) usage with time until it resets",
+  "types": "./types/index.d.ts"
+}
